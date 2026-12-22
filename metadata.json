@@ -1,0 +1,11 @@
+{
+  "uuid": "core-glance@raounix.github.io",
+  "name": "CoreGlance",
+  "description": "CPU usage and temperature per core, GPU usage and temperature, and per-interface network speed with daily and monthly data usage, all in the top bar.",
+  "shell-version": [
+    "50"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.core-glance",
+  "url": "https://github.com/raounix/core-glance",
+  "version": 1
+}

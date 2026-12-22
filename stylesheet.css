@@ -1,0 +1,93 @@
+/*
+ * Colours are defined for a dark background first; `.smx-light` is added at runtime
+ * to the panel box / menu content when the theme there is light, and overrides them.
+ */
+
+/* ---------- panel ---------- */
+.smx-panel-seg { spacing: 3px; padding: 0 3px; }
+.smx-panel-key { font-size: 0.8em; font-weight: bold; color: rgba(255,255,255,0.6); }
+.smx-light .smx-panel-key { color: rgba(0,0,0,0.55); }
+.smx-panel-val { font-feature-settings: "tnum"; min-width: 2.2em; text-align: right; }
+.smx-net-val { min-width: 3em; font-weight: bold; }
+
+/* ---------- status colours (text) ---------- */
+.smx-ok   { color: #8ff0a4; }
+.smx-warm { color: #f9f06b; }
+.smx-hot  { color: #ff7b63; font-weight: bold; }
+.smx-light .smx-ok   { color: #1b7f3b; }
+.smx-light .smx-warm { color: #a65d00; }
+.smx-light .smx-hot  { color: #c01c28; }
+
+/* download green, upload red */
+.smx-down { color: #57e389; }
+.smx-up   { color: #ff7b63; }
+.smx-light .smx-down { color: #1b7f3b; }
+.smx-light .smx-up   { color: #c01c28; }
+
+/* ---------- bars ---------- */
+.smx-bar { width: 150px; height: 8px; border-radius: 4px; background-color: rgba(255,255,255,0.14); }
+.smx-light .smx-bar { background-color: rgba(0,0,0,0.12); }
+.smx-bar-wide { width: 150px; }
+.smx-bar-fill { border-radius: 4px; }
+.smx-ok-bg   { background-color: #2ec27e; }
+.smx-warm-bg { background-color: #e5a50a; }
+.smx-hot-bg  { background-color: #e01b24; }
+
+/* ---------- secondary text ---------- */
+.smx-dim { color: rgba(255,255,255,0.7); font-size: 0.9em; }
+.smx-light .smx-dim { color: rgba(0,0,0,0.62); }
+.smx-temp { font-feature-settings: "tnum"; }
+
+/* ---------- menu layout ---------- */
+.smx-item, .smx-item:hover, .smx-item:focus { background-color: transparent; }
+.smx-content { min-width: 580px; spacing: 4px; }
+.smx-header { margin-top: 10px; padding-bottom: 3px; border-bottom: 1px solid rgba(255,255,255,0.18); }
+.smx-light .smx-header { border-bottom: 1px solid rgba(0,0,0,0.15); }
+.smx-header-title { font-weight: bold; font-size: 1.05em; }
+.smx-header-info { font-feature-settings: "tnum"; font-weight: bold; }
+.smx-sub { font-size: 0.85em; margin-bottom: 2px; }
+.smx-rows { spacing: 2px; }
+.smx-row { spacing: 10px; padding: 1px 0; font-feature-settings: "tnum"; }
+
+.smx-badge { min-width: 2.2em; text-align: center; font-size: 0.75em; font-weight: bold;
+             border-radius: 4px; padding: 1px 4px; }
+.smx-badge-p  { background-color: rgba(98,160,234,0.35); }
+.smx-badge-e  { background-color: rgba(87,227,137,0.28); }
+.smx-badge-lp { background-color: rgba(220,138,221,0.35); }
+.smx-light .smx-badge-p  { background-color: rgba(53,132,228,0.18); color: #1a5fb4; }
+.smx-light .smx-badge-e  { background-color: rgba(46,194,126,0.2);  color: #146b3a; }
+.smx-light .smx-badge-lp { background-color: rgba(145,65,172,0.16); color: #6d2f85; }
+
+.smx-c-name  { min-width: 6.2em; }
+.smx-hottest { font-weight: bold; }
+.smx-c-temp  { min-width: 3em; text-align: right; }
+.smx-c-pct   { min-width: 3.2em; text-align: right; }
+.smx-c-freq  { min-width: 5em; text-align: right; }
+.smx-c-gname { min-width: 9.2em; }
+.smx-c-mname { min-width: 9.2em; }
+.smx-c-mval  { min-width: 9em; }
+
+.smx-net-head { margin-top: 2px; }
+.smx-c-iface { min-width: 10em; }
+.smx-iface-kind { font-size: 0.8em; }
+.smx-c-speed { min-width: 8em; }
+.smx-c-usage { min-width: 7.5em; }
+.smx-reset { padding: 2px 8px; border-radius: 6px; }
+.smx-reset:hover { background-color: rgba(127,127,127,0.2); }
+
+/* ---------- apps ---------- */
+.smx-apps-toggle { margin-top: 8px; padding: 6px 8px; border-radius: 8px; background-color: rgba(127,127,127,0.12); }
+.smx-apps-toggle:hover, .smx-apps-toggle:focus { background-color: rgba(127,127,127,0.24); }
+.smx-apps-arrow { min-width: 1.2em; font-weight: bold; }
+.smx-apps-title { font-weight: bold; }
+.smx-apps { padding: 4px 0 0 0; }
+.smx-apps-status { padding: 2px 0 4px 0; }
+.smx-apps .smx-iface-name { max-width: 10em; }
+.smx-apps-toggle-box { spacing: 6px; }
+.smx-apps-toggle-box .smx-dim { padding-left: 12px; }
+.smx-apps-status { max-width: 560px; }
+.smx-cmd-row { spacing: 8px; margin: 2px 14px 6px 0; }
+.smx-cmd { font-family: monospace; font-size: 0.85em; padding: 6px 8px; border-radius: 6px;
+           background-color: rgba(127,127,127,0.15); max-width: 440px; }
+.smx-copy { padding: 4px 10px; border-radius: 6px; background-color: rgba(127,127,127,0.2); }
+.smx-copy:hover, .smx-copy:focus { background-color: rgba(127,127,127,0.35); }

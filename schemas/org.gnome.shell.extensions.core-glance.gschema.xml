@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.core-glance" path="/org/gnome/shell/extensions/core-glance/">
+    <key name="refresh-interval" type="u">
+      <range min="1" max="10"/>
+      <default>2</default>
+      <summary>Refresh interval in seconds</summary>
+    </key>
+    <key name="show-cpu" type="b"><default>true</default><summary>Show CPU in panel</summary></key>
+    <key name="show-gpu" type="b"><default>true</default><summary>Show GPU in panel</summary></key>
+    <key name="show-net" type="b"><default>true</default><summary>Show network speed in panel</summary></key>
+    <key name="hidden-interfaces" type="s">
+      <default>'lo,veth*,docker*,br-*'</default>
+      <summary>Comma-separated glob patterns of interfaces to hide</summary>
+    </key>
+    <key name="track-apps" type="b">
+      <default>true</default>
+      <summary>Track per-application network usage with nethogs</summary>
+    </key>
+    <key name="panel-interface" type="s">
+      <default>'auto'</default>
+      <summary>Interface shown in the panel ('auto' = sum of Wi-Fi/LAN/Mobile)</summary>
+    </key>
+  </schema>
+</schemalist>
